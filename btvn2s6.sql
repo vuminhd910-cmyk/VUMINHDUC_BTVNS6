@@ -17,3 +17,7 @@ VALUES
 select hotelId, Min(price_per_night) minPrice 
 from rooms 
 group by hotelId 
+
+-- khi loại bỏ room_name thì hệ thống sẽ ko còn bị loạn khi không bt chọn dữ liệu nào để gom nhóm 
+-- vì khi dùng group by thì hệ thống sẽ hiểu phải nhóm theo hotelId và đưa ra mức giá bé nhất , nếu để room_name 
+-- thì có quá nhiều tên và phòng khác nhau nên lm cho hệ thống ko bt chọn phòng nào  
